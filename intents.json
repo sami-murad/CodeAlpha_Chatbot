@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey"],
+      "responses": ["Hello! How can I help you?", "Hi there!", "Hey! Ask me something."]
+    },
+    {
+      "tag": "about",
+      "patterns": ["what is this", "about project", "what do you do"],
+      "responses": ["This is a cloud-based chatbot developed for the CodeAlpha internship."]
+    },
+    {
+      "tag": "help",
+      "patterns": ["help", "support", "assist"],
+      "responses": ["Sure! Please tell me how I can help you."]
+    },
+    {
+      "tag": "bye",
+      "patterns": ["bye", "goodbye"],
+      "responses": ["Goodbye! Have a great day."]
+    }
+  ]
+}
